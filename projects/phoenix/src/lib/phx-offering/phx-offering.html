@@ -1,0 +1,49 @@
+<ion-card
+  class="account-option"
+  [class.selected]="selected"
+  (click)="onSelect()"
+  role="button"
+  aria-pressed="{{ selected }}"
+>
+  <ion-item lines="none">
+    <!-- Left icon -->
+    <ion-icon
+      [name]="icon"
+      class="account-icon"
+      slot="start"
+    ></ion-icon>
+
+    <!-- Main content -->
+    <ion-label>
+      <div class="title-row">
+        <h2 class="title">{{ title }}</h2>
+
+        <ion-chip
+          *ngIf="required"
+          class="required-chip"
+        >
+          Required
+        </ion-chip>
+      </div>
+
+      <p class="subtitle">{{ subtitle }}</p>
+
+      <ion-button
+        fill="clear"
+        size="small"
+        class="learn-more"
+        (click)="onLearnMore($event)"
+      >
+        Learn more
+      </ion-button>
+    </ion-label>
+
+    <!-- Selected check -->
+    <ion-icon
+      *ngIf="selected"
+      name="checkmark-circle"
+      class="selected-icon"
+      slot="end"
+    ></ion-icon>
+  </ion-item>
+</ion-card>

@@ -1,0 +1,19 @@
+<div class="pds-input-wrapper">
+    <ion-icon
+      *ngIf="type=='password'"
+      [name]="eyeIcon"
+      class="pds-input-icon"
+      slot="start"
+      (click)="togglePassword()"
+    ></ion-icon>
+        <ion-input
+        label-placement="floating"
+        class="pds-input"
+        fill="outline"
+        [label]="label"
+        [type]="type"
+        inputmode="text"
+        [value]="value"
+        (ionInput)="onInput($event)"
+    ></ion-input>
+</div>    

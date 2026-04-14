@@ -1,0 +1,17 @@
+
+/* Placeholder/caret adjustments */
+:host {
+  display: block;
+  margin-bottom: 12px;
+}
+
+.pds-input-wrapper {
+  .pds-input-icon {
+    position: absolute;
+    right: 12px;
+  }
+
+  .pds-input {
+    --border-radius:  12px;
+  }
+}

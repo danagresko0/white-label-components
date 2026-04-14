@@ -1,0 +1,57 @@
+.account-option {
+  margin: 12px 0;
+  border-radius: 12px;
+  cursor: pointer;
+
+  ion-item {
+    --inner-padding-end: 8px;
+    --padding-start: 12px;
+    align-items: flex-start;
+  }
+}
+
+.account-icon {
+  font-size: 28px;
+  color: var(--ion-color-success);
+  margin-top: 4px;
+}
+
+.title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.required-chip {
+  height: 24px;
+  font-size: 12px;
+  background: #f2f2f7;
+  color: #000;
+}
+
+.subtitle {
+  margin: 6px 0;
+  color: var(--ion-color-medium);
+}
+
+.learn-more {
+  padding: 0;
+  --padding-start: 0;
+  --padding-end: 0;
+  font-weight: 500;
+}
+
+.selected-icon {
+  font-size: 24px;
+  color: var(--ion-color-medium);
+}
+
+.selected {
+  border: 2px solid var(--ion-color-primary);
+}
