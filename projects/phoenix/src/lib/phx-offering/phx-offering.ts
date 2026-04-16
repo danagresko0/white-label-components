@@ -12,7 +12,7 @@ export class PhxOffering {
   @Input() subtitle?: string;
   @Input() required = false;
   @Input() selected = false;
-  @Input() icon = 'person-outline';
+  @Input() icon = 'person';
 
   @Output() select = new EventEmitter<void>();
   @Output() learnMore = new EventEmitter<void>();

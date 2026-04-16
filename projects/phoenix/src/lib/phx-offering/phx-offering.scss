@@ -1,18 +1,18 @@
-.account-option {
+.pds-offering {
   margin: 12px 0;
   border-radius: 12px;
   cursor: pointer;
 
-  ion-item {
-    --inner-padding-end: 8px;
-    --padding-start: 12px;
-    align-items: flex-start;
-  }
 }
 
-.account-icon {
+.pds-offering-item {
+  --inner-padding-end: 8px;
+  --padding-start: 12px;
+  align-items: center;
+}
+.pds-offering-icon {
   font-size: 28px;
-  color: var(--ion-color-success);
+  color: var(--ion-color-tertiary);
   margin-top: 4px;
 }
 
