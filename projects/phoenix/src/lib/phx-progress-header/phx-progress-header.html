@@ -1,0 +1,9 @@
+<div class="phx-progress-header">
+<!-- insert ionic progress bar -->
+<ion-progress-bar [value]="progress" ></ion-progress-bar>
+    <div class="phx-progress-header-content">
+        <h2 class="title">{{ title }}</h2>
+        <p *ngIf="subtitle" class="subtitle">{{ subtitle }}</p>
+        <sub *ngIf="subText" class="subscript">{{subText}}</sub>
+    </div>
+</div>

@@ -1,0 +1,25 @@
+{
+    "offerings": {
+        "progressHeader": {
+            "progress": 0.25
+        },
+        "offeringsList": {
+            "individual": {
+                "visible": true,
+                "icon": "cash-outline" 
+            },
+            "crypto": {
+                "visible": true,
+                "icon": "analytics-outline"
+            },
+            "roth": {
+                "visible": true,
+                "icon": "pricetags-outline"
+            },
+            "traditional": {
+                "visible": true,
+                "icon": "pricetags-outline"
+            }
+        }
+    }
+}

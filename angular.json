@@ -30,6 +30,31 @@
           "options": {
             "tsConfig": "projects/phoenix/tsconfig.spec.json"
           }
+        },
+        "storybook": {
+          "builder": "@storybook/angular:start-storybook",
+          "options": {
+            "configDir": "projects/phoenix/.storybook",
+            "browserTarget": "phoenix:build",
+            "compodoc": false,
+            "port": 6006,
+            "styles": [
+              "projects/phoenix/src/styles/variables.css"
+            ]
+          }
+        },
+        "build-storybook": {
+          "builder": "@storybook/angular:build-storybook",
+          "options": {
+            "configDir": "projects/phoenix/.storybook",
+            "browserTarget": "phoenix:build",
+            "compodoc": false,
+            "outputDir": "storybook-static",
+            "styles": [
+              "projects/phoenix/src/styles/global.scss",
+              "projects/phoenix/src/styles/variables.css"
+            ]
+          }
         }
       }
     }

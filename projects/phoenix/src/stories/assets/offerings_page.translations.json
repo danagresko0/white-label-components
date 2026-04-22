@@ -1,0 +1,26 @@
+{
+    "offerings": {
+        "progressHeader": {
+            "title": "Explore Accounts",
+            "subtitle": "Choose an account to get started"
+        },
+        "offeringsList": {
+            "individual": {
+                "title": "Individual Brokerage",
+                "subtitle": "Taxable investment account"
+            },
+            "crypto": {
+                "title": "Crypto",
+                "subtitle": "Cash management account for enhanced saving "
+            },
+            "roth": {
+                "title": "Roth IRA",
+                "subtitle": "Retirement account with tax-free growth"
+            },
+            "traditional": {
+                "title": "Traditional IRA",
+                "subtitle": "Retirement account with tax-free growth"
+            }
+        }
+    }
+}

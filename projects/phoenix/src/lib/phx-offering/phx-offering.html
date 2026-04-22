@@ -40,8 +40,7 @@
 
     <!-- Selected check -->
     <ion-icon
-      *ngIf="selected"
-      name="checkmark-circle"
+      name="{{selected ? 'checkmark-circle' : 'ellipse-outline'}}"
       class="selected-icon"
       slot="end"
     ></ion-icon>

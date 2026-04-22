@@ -8,7 +8,7 @@ import { CommonModule } from '@angular/common';
   selector: 'phx-input',
     imports: [IonInput, IonLabel, IonIcon, IonItem, IonInputPasswordToggle, CommonModule],
   templateUrl: './phx-input.html',
-  styleUrls: ['./phx-input.scss'],
+  styleUrls: ['../../styles/variables.css','./phx-input.scss'],
   providers: [
     {
       provide: NG_VALUE_ACCESSOR,
