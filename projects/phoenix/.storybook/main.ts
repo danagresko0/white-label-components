@@ -6,9 +6,9 @@ const config: StorybookConfig = {
     "../src/**/*.stories.@(js|jsx|mjs|ts|tsx)"
   ],
   "addons": [
-    "@storybook/addon-a11y",
     "@storybook/addon-docs",
-    'storybook-dark-mode'
+    'storybook-dark-mode',
+    "@ljcl/storybook-addon-cssprops"
   ],
   "framework": "@storybook/angular"
 };

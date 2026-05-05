@@ -12,7 +12,8 @@ const meta: Meta<PhxOffering> = {
     subtitle: 'Taxable investment account',
     required: false,
     selected: false,
-    icon: 'star'
+    icon: 'person',
+    select: () => console.log('Offering selected')
   },
 };
 
@@ -26,7 +27,8 @@ export const Default: Story = {
     subtitle: 'Taxable investment account',
     required: true,
     selected: false,
-    icon: 'star'
+    icon: 'star',
+    select: () => console.log('Offering selected'),
   },
 };
 

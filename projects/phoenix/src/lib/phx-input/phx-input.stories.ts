@@ -5,7 +5,6 @@ import { PhxInput } from './phx-input';
 const meta: Meta<PhxInput> = {
   title: 'Example/PhxInput',
   component: PhxInput,
-  tags: ['autodocs'],
   argTypes: {},
   args: {  },
 };

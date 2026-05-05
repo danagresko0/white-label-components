@@ -1,25 +1,30 @@
 {
-    "offerings": {
-        "progressHeader": {
-            "progress": 0.25
-        },
-        "offeringsList": {
-            "individual": {
-                "visible": true,
-                "icon": "cash-outline" 
-            },
-            "crypto": {
-                "visible": true,
-                "icon": "analytics-outline"
-            },
-            "roth": {
-                "visible": true,
-                "icon": "pricetags-outline"
-            },
-            "traditional": {
-                "visible": true,
-                "icon": "pricetags-outline"
-            }
-        }
+  "offerings": {
+    "progressHeader": {
+		"progress": 0.25
+    },
+    "offeringsList": {
+		"individual": {
+				"required": true,
+				"visible": true,
+				"icon": "cash-outline" 
+		},
+		"crypto": {
+				"required": false,
+				"visible": true,
+				"icon": "analytics-outline"
+		},
+		"roth": {
+				"required": false,
+				"visible": true,
+				"icon": "pricetags-outline"
+		},
+		"traditional": {
+				"required": false,
+				"visible": true,
+				"icon": "pricetags-outline"
+		},
+		"order": ["individual", "crypto", "roth", "traditional"]
     }
+  }
 }

@@ -7,9 +7,11 @@ import { provideIonicAngular } from '@ionic/angular/standalone';
 import * as allIcons from 'ionicons/icons';
 import { addIcons } from 'ionicons';
 import { withThemeByDataAttribute } from '@storybook/addon-themes';
+import customIcons from '../src/stories/assets/icons.json';
+import { CssPropsBlock } from "@ljcl/storybook-addon-cssprops";
 
+addIcons({ ...allIcons, ...customIcons });
 
-addIcons(allIcons);
 const preview: Preview = {
   parameters: {
     controls: {
@@ -18,7 +20,25 @@ const preview: Preview = {
        date: /Date$/i,
       },
     },
-    
+    cssprops: {
+      "pds-color-surface": {
+        control: "color",
+        description: "Background color",
+      },
+      "pds-color-primary": {
+        control: "color",
+        description: "Primary Brand Color",
+      },
+      "pds-color-secondary": {
+        control: "color",
+        description: "Secondary Brand Color",
+      },
+      "pds-button-primary-default": {
+        control: "color",
+        description: "Primary Button Color",
+      },
+      presetColors: []
+    }
   },
   decorators: [
     withThemeByDataAttribute({

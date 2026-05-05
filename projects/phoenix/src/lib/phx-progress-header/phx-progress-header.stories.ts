@@ -22,7 +22,7 @@ export const Default: Story = {
   args: {
     title: 'Explore Accounts',
     subtitle: 'Lorem ipsum dolor sit amet consectetur',
-    subText: '(* Required fields)',
+    subText: '* Required fields',
     progress: 0.25
   },
 };

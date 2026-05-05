@@ -1,6 +1,6 @@
 .phx-progress-header-content {
     padding: 24px;
-    background-color: var(--phx-color-surface);
+    background-color: var(--pds-color-secondary, var(--phx-color-secondary));
     font-family: var(--ion-font-family);
 }
 
@@ -8,7 +8,8 @@
     font-size: var(--font-size-Title2);
     margin: 0;
     margin-bottom: 4px;
-    font-weight: normal;
+    font-weight: 600;
+    color: var(--pds-color-surface, var(--phx-color-surface));
 }
 .subtitle {
     font-size: var(--Typography-size-16);
@@ -16,4 +17,17 @@
 }
 .subtitle {
     font-size: var(--font-size-Callout);
+    color: var(--pds-color-surface, var(--phx-color-surface));
+}
+.subscript {
+    font-size: var(--font-size-Footnote);
+    color: var(--pds-color-surface, var(--phx-color-surface));
+}
+.progress-buffer-bar {
+    background-color: var(--pds-color-secondary, var(--phx-color-secondary));
+}
+
+ion-progress-bar {
+    --background: var(--pds-foreground-accent-secondary, var(--phx-foreground-accent-secondary));
+    --progress-background: var(--pds-foreground-accent-primary, var(--phx-foreground-accent-primary));
 }

@@ -1,16 +1,18 @@
-import { Component, Input } from '@angular/core';
+import { Component, EventEmitter, Input, Output } from '@angular/core';
 import { CommonModule } from '@angular/common';
 
 import { HeaderComponent } from './header.component';
 import type { User } from './user';
+import { PhxHeader } from '../lib/phx-header/phx-header'; 
 import { PhxOffering } from '../lib/phx-offering/phx-offering'; 
 import { PhxProgressHeader } from '../lib/phx-progress-header/phx-progress-header'
 
 @Component({
   selector: 'storybook-page',
   standalone: true,
-  imports: [CommonModule, HeaderComponent, PhxOffering, PhxProgressHeader],
+  imports: [CommonModule, HeaderComponent, PhxOffering, PhxProgressHeader, PhxHeader],
   template: `<article class="offerings-page">
+<phx-header></phx-header>
   <phx-progress-header
     title="{{translations.progressHeader.title}}"
     subtitle="{{translations.progressHeader.subtitle}}"
@@ -19,6 +21,7 @@ import { PhxProgressHeader } from '../lib/phx-progress-header/phx-progress-heade
   <section class="storybook-page">
     <phx-offering
       *ngIf="offeringsData.offeringsList.individual.visible"
+      required="offeringsData.offeringsList.individual.required"
       title="{{translations.offeringsList.individual.title}}"
       subtitle="{{translations.offeringsList.individual.subtitle}}"
       icon="{{ offeringsData.offeringsList.individual.icon }}"
@@ -49,6 +52,12 @@ import { PhxProgressHeader } from '../lib/phx-progress-header/phx-progress-heade
       (select)="onSelect()"
       (learnMore)="onLearnMore($event)"
     ></phx-offering>
+        
+    <ion-button
+    class="register-button"
+    expand="block">
+    Learn More
+  </ion-button>
   </section>
 </article>`,
   styleUrls: ['./assets/storybook.styles.css'],
@@ -56,4 +65,5 @@ import { PhxProgressHeader } from '../lib/phx-progress-header/phx-progress-heade
 export class OfferingsPage {
   @Input() offeringsData = {};
   @Input() translations = {};
+  @Output() onSelect = new EventEmitter<void>();
 }
